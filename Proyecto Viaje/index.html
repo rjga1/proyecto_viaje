@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Título de la página -->
+    <title>Registro de Busetas (v.01)</title>
+    <meta property="og:title" content="Registro de Busetas (v.01)" />
+    <!-- Descripción corta -->
+    <meta property="og:description" content="Registro de viajes en buseta." />
+    <!-- Imagen que se muestra en WhatsApp (logo o imagen destacada, 800x418 px recomendado) -->
+    <meta property="og:image" content="https://proyectos-negocios-v10.vercel.app/resources/logo.png" />
+    <!-- URL del proyecto -->
+    <meta property="og:url" content="https://proyectos-negocios-v10.vercel.app" />
+    <!-- Tipo de contenido -->
+    <meta property="og:type" content="website" />
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="./resources/favicon.png">
+    <!-- Estilos CSS (usando el mismo nombre de styles.css) -->
+    <link rel="stylesheet" href="styles.css?v251103-1750" />
+</head>
+
+<body>
+    <h3 style="width: 450px;">REGISTRO DE BUSETAS v.01</h3>
+    <!-- Contenedor principal de la app, ID "viajes" se mantiene -->
+    <section id="viajes">
+        <div>
+            <!-- Botón actualizado para agregar una buseta -->
+            <button id="viajes_btAgregarBuseta">Agregar Buseta</button>
+        </div>
+    </section>
+    <section style="font-size: 10px;">
+        <h3>BUSETAS REGISTRADAS</h3>
+        <table>
+            <thead>
+                <tr>
+                    <!-- Cabeceras de la tabla actualizadas -->
+                    <th style="width: 150px;">Placa</th>
+                    <th style="width: 300px;">Destino</th>
+                </tr>
+            </thead>
+            <!-- ID del cuerpo de la tabla se mantiene -->
+            <tbody id="viajes_divGruposRegistrados"> </tbody>
+        </table>
+    </section>
+    <script type="module">
+        // Importa el Cl_index principal, que cargará el resto
+        import Cl_index from "./dist/Cl_index.js";
+        new Cl_index()
+    </script>
+</body>
+
+</html>
